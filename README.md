@@ -1,17 +1,17 @@
 # Hey, I'm David
 
-Senior Product Manager at Expedia Group in Austin. I build account linking for Expedia's loyalty and AI partners, so travelers' member benefits follow them into agentic AI experiences.
+Senior Product Manager at Expedia Group in Austin. I grow Expedia membership on our site and inside AI agents.
 
 **What I work on**
 
-- **Account linking for AI**: Expedia with AI partners like OpenAI, Anthropic, Google, Meta, and Amazon. Travelers connect their Expedia account, or join our rewards program, without leaving the assistant
-- **Member benefits everywhere**: member prices inside AI assistants, and loyalty partnerships where members earn perks
-- **AI permissions**: clear consent, scoped permissions, and revocable access for when an assistant acts on a traveler's behalf, across MCP-based integrations
+- **Agentic commerce**: account linking puts Expedia member benefits inside partners like ChatGPT, Claude, and Muse, so travelers can shop and book with an agent
+- **Member discounts**: how Expedia's member discount shows up across the shopping journey, and the messaging that convinces guests to sign in for it
+- **Delegated access**: fine-grained permissions for agents acting on a traveler's behalf, with clear consent, scoped access, and a way to take it back
 - **Building**: I use AI tools to ship features and experiments to production. Side projects here are where ideas get tested first, like [Sentinel](https://github.com/davidkwartler/sentinel), session-hijack detection with device fingerprints and AI
 
 **Currently thinking about**
 
-- What makes a traveler link an account inside someone else's app?
+- How an agent should get permission to pay: scoped, revocable, and readable by a normal person
 - Consent models for agent delegation. Who did the user *actually* authorize?
 - Authorization patterns beyond OAuth's browser-and-device assumptions
 
